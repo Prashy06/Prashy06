@@ -2,17 +2,23 @@
   <img src="pixel-room-prash-here.gif" alt="Prash Here Pixel Room" />
 </p>
 
-<p align="center">
-## Hey Prash here!
+<div align="center">
 
-###   Buliding @superposition | NASA Space Apps’25 Global Winner | Research Intern @SRM GROUP | ECE Undergrad @SRM EEC
+**Hey Prash here!**
 
-[![Email](https://img.shields.io/badge/Email-prasanth4306%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prasanth4306@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prasanth-gopalakrishnan-27995a302/)
-[![Linktree](https://img.shields.io/badge/Linktree-praashy-43E55E?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/praashy)
+### **Building @superposition | NASA Space Apps’25 Global Winner | Research Intern @SRM GROUP | ECE Undergrad @SRM EEC**
+
+<a href="mailto:prasanth4306@gmail.com">
+  <img src="https://img.shields.io/badge/Email-prasanth4306%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://www.linkedin.com/in/prasanth-gopalakrishnan-27995a302/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://linktr.ee/praashy">
+  <img src="https://img.shields.io/badge/Linktree-praashy-43E55E?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" />
+</a>
+
 </div>
-</p>
-
 ---
 
 ## 🎯 Domains of Working
