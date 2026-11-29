@@ -2,7 +2,8 @@
   <img src="pixel-room-prash-here.gif" alt="Prash Here Pixel Room" />
 </p>
 
-## Hey Prash here!
+<p align="center">
+### Hey Prash here!
 
 ###   Buliding @superposition | NASA Space Apps’25 Global Winner | Research Intern @SRM GROUP | ECE Undergrad @SRM EEC
 
@@ -10,6 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prasanth-gopalakrishnan-27995a302/)
 [![Linktree](https://img.shields.io/badge/Linktree-praashy-43E55E?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/praashy)
 </div>
+</p>
 
 ---
 
