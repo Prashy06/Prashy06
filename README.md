@@ -1,9 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <a href="https://www.gitskins.com">
-    <img src="https://www.gitskins.com/api/section/pixel-room?username=prashy06&mode=dark&v=2026-11-11&pv=zBml7wEC8cx8BJ2_" alt="prashy06's Pixel Room" />
-  </a>
+  <img src="/home/prash/Downloads/pixel-room-prash-here.gif" alt="Prash Here Pixel Room" />
 </p>
 
 # Hey Prash here!
