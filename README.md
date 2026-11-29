@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-### Hey Prash here!
+## Hey Prash here!
 
 ###   Buliding @superposition | NASA Space Apps’25 Global Winner | Research Intern @SRM GROUP | ECE Undergrad @SRM EEC
 
