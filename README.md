@@ -1,8 +1,8 @@
-<img width="880" height="448" alt="image" src="https://github.com/user-attachments/assets/d472641b-df7b-4ce0-a582-ed68c4cd4c37" />
+<p align="center">
+  <img src="pixel-room-prash-here.gif" alt="Prash Here Pixel Room" />
+</p>
 
-
-
-# Hey Prash here!
+## Hey Prash here!
 
 ###   Buliding @superposition | NASA Space Apps’25 Global Winner | Research Intern @SRM GROUP | ECE Undergrad @SRM EEC
 
