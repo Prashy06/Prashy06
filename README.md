@@ -1,8 +1,6 @@
-<div align="center">
+<img width="880" height="448" alt="image" src="https://github.com/user-attachments/assets/f2aacf5b-46bb-4d13-8521-6c84706a4ff7" /><div align="center">
+<img width="880" height="448" alt="image" src="https://github.com/user-attachments/assets/3a68dafb-0d85-4391-bfbb-e02055b8d870" />
 
-<p align="center">
-  <img src="/home/prash/Downloads/pixel-room-prash-here.gif" alt="Prash Here Pixel Room" />
-</p>
 
 # Hey Prash here!
 
