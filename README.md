@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Header GIF" width="500"/>
+<img src="[https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif](https://www.gitskins.com/api/section/pixel-room?username=prashy06&mode=dark&v=2026-11-11&pv=zBml7wEC8cx8BJ2_)" alt="Header GIF" width="500"/>
 
 # Hey Prash here!
 
