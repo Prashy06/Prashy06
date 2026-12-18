@@ -28,11 +28,6 @@
     <td align="center" width="25%">
       <img src="https://img.icons8.com/?size=100&id=106755&format=png&color=000000" width="50" height="50"/>
       <sub>FPGA & Digital Design</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/?size=100&id=oaoTa6nA7qv3&format=png&color=000000" width="50" height="50"/>
-      <sub>Embedded Systems & IoT</sub>
-    </td>
     <td align="center" width="25%">
       <img src="https://img.icons8.com/?size=100&id=tKsXm4DwwFF1&format=png&color=000000" width="50" height="50"/>
       <sub>Hardware–Software Integration</sub>
